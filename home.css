@@ -1,0 +1,174 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+#firstsec{
+    background-color: rgb(54, 50, 46);
+    width: 100%;
+    height: 90vh;
+}
+span{
+    color: rgb(2, 2, 80);
+}
+
+/* navbar */
+a{
+    text-decoration: none;
+    color: darkcyan;
+    
+}
+.btn{
+    padding: 10px 20px;
+    background-color: azure;
+    border-radius: 10px;
+}
+.navbar{
+    width: 100%; height: 10vh;
+    background-color: rgb(192, 228, 34);
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 10px;
+    gap: 25%;
+
+}
+.links{
+    display: flex;
+    gap: 10%;
+}
+.link1{
+    display: flex;
+    gap: 25%;
+}
+/* paragraph */
+
+.intro{
+    width: 100%;
+    padding: 8% 10%;
+    
+}
+.skills{
+    margin-top: 1.2%;
+    margin-bottom: 1.2%;
+}
+
+.link{
+    margin-top: 4%;
+    display: flex;
+    gap: 5%;
+    
+}
+.w1{
+    padding: 10px 20px;
+    background-color: rgb(55, 34, 95);
+    border-radius: 10px;
+}
+.w2{
+    padding: 10px 20px;
+    background-color: rgb(75, 70, 65);
+    border-radius: 10px;
+}
+
+/* second section */
+
+#secondsec{
+    width: 100%; height: 100vh;
+    background-color: rgb(107, 100, 100);
+}
+.heading3{
+    margin-top: 1.5%;
+    margin-bottom: 1.5%;
+}
+.introduction{
+    padding: 5% 10%;
+}
+.buton{
+     padding: 10px 20px;
+    background-color: azure;
+    border-radius: 10px;
+    display: flex;
+    margin-top: 5%;
+    width: 20%;
+    align-content: center;
+    justify-content: center;
+}
+
+
+
+/* About page */
+
+#firstsec1{
+     background-color: rgb(255, 255, 255);
+    width: 100%;
+    height: 120vh;
+}
+
+.about{
+    margin-top: 10%;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    gap: 20%;
+}
+.image{
+    width: 100%; height: 50vh;
+    border-radius: 20px;
+    border-style: double;
+}
+.heading2{
+    margin-top: 2%;
+    margin-bottom: 2%;
+}
+.box{
+    width: 15%; height: 20vh;
+    background-color: chocolate;
+    border-radius: 5px;
+    border-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.boxs{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    gap: 10px;
+    margin-top: 5%;
+}
+
+
+/* skills page */
+
+.skill{
+    
+    margin-left: 10%;
+    margin-top: 10%;
+}
+.boxis{
+    display: flex;
+    
+    margin-left: 10%;
+    gap: 20px;
+   
+}
+.tools{
+    margin-left: 10%;
+    margin-top: 5%;
+    margin-bottom: 1%;
+}
+.boxs2{
+    display: flex;
+    margin-left: 10%;
+    gap: 30px;
+    
+}
+.box2{
+    width: 22%; height: 25vh;
+    background-color: chocolate;
+    border-radius: 5px;
+    border-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
